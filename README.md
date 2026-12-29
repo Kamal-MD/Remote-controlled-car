@@ -23,4 +23,4 @@ Arduino Uno, HC-05, L298N, HC-SR04, two DC motors, caster ball, 4 x AA batteries
 Holding F at an obstacle: the car reverses, then drives forward again and can hit it.
 
 ## AI use
-ChatGPT generated the code from my prompts; I reviewed and revised it. Claude helped with debugging and drafted this README.
+ChatGPT generated the code from my prompts; I reviewed and revised it. Claude drafted this README.
